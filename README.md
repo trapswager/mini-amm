@@ -1,5 +1,7 @@
 # MiniAMM
 
+[Русская версия / Russian version](README.ru.md)
+
 A minimal constant-product automated market maker (x · y = k, Uniswap V2 style) for a single token pair, written in Solidity 0.8 with OpenZeppelin and tested with Foundry. It's a learning and portfolio project that shows how AMM pricing, LP shares, slippage protection and re-entrancy safety work in code.
 
 ![tests](https://github.com/trapswager/mini-amm/actions/workflows/test.yml/badge.svg)
